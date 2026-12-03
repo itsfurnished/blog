@@ -1,0 +1,1 @@
+Pick the home type that best describes your building and helps guests find it in search.

@@ -1,0 +1,1 @@
+Adding Your Beds and Guest Count

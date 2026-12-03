@@ -1,0 +1,1 @@
+Set a monthly rent for your furnished home by comparing similar homes nearby and deciding what rent covers.

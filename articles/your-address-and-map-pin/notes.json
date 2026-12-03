@@ -1,0 +1,83 @@
+{
+  "createdAt": "2026-11-30T18:25:46.239Z",
+  "description": "This is one of the articles in the collection of articles that describes in details one of the steps of the the listing creation flow. This article will be directly linked to from that step in the listing creation flow in the app",
+  "outline": "- Simple intro: the address step is one of the steps in listing your home on itsFurnished; short preview of the guide\n- Simplest answer: enter street and ZIP, then drag the map until the pin is on your home [1][2]\n\n## How to set your address\n\n- Street address and ZIP code; city and state fill in automatically [1]\n- No unit number asked [1]\n- Select **Place my pin** to open the map [1][2]\n\n## How to place your map pin\n\n- Drag the map; the pin stays centered [2]\n- Wherever you stop is the saved location [2][4]\n- Street map, not satellite; new builds may look empty [4]\n\n## What to do when your address can't be found\n\n- Map opens on your street or neighborhood [3]\n- Drag to your home and continue; brand-new addresses work [3][4]\n\n## What guests see of your address\n\n- City and state, never the street address [5][6]\n- Neighborhood circle, never your exact pin [7][8]\n- Circle sits within roughly a few blocks [9]\n- You share the exact address in chat once a stay is confirmed [5]\n\n## How to change your address later\n\n- Before creating the listing: **Update address**, then fix and re-pin [2][5]\n- After that: message itsFurnished (confirm still true) [5]\n- Link: How to list your home on itsFurnished",
+  "research": [
+    {
+      "id": "6cdae6da-02db-4c57-af18-0ea5f36806b5",
+      "by": "claude",
+      "title": "itsFurnished app: Address step of the listing flow",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/address-step.tsx",
+      "notes": "The host types a Street address (placeholder \"1247 Oak St\") and a 5-digit ZIP code. The ZIP field accepts digits only. Once five digits are entered, city and state fill in automatically (for example \"Austin, TX\") with a check mark. The \"Place my pin\" button stays disabled until a street and a valid ZIP are both entered. The step has no address suggestions dropdown. A unit or apartment number is not collected.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "64ce33e1-6b2e-4993-b029-6f69d8610497",
+      "by": "claude",
+      "title": "itsFurnished app: Address step, pin placement and locking",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/address-step.tsx",
+      "notes": "After \"Place my pin\", the address locks into a read-only line and a map opens with the heading \"Drag the map until the pin is on your home\". The pin stays fixed at the center, and the host drags the map beneath it. Wherever they stop is the location saved. The \"Update address\" button unlocks the fields again. Continue is blocked with \"Enter your address and confirm the pin.\" until the address is confirmed and a pin is set.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "d1d04f2f-c471-4060-8ead-b1834f5b2114",
+      "by": "claude",
+      "title": "itsFurnished app: Address step, what hosts see when the lookup is imprecise",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/address-step.tsx",
+      "notes": "If the address can't be found, the map opens on the host's neighborhood (the ZIP's center) with the note \"We couldn’t find that address, so we’ve started you in your neighborhood.\" If only the street is found, the note reads \"We’ve started you on your street.\" A failed lookup never blocks the host, who can still drag the pin to the right spot. A resumed draft reopens already confirmed, with the saved address and pin.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "d59291ab-8f8e-4317-bfaf-250da4a95154",
+      "by": "claude",
+      "title": "itsFurnished docs: Host Home Geolocation (2026-08-06)",
+      "url": "../docs/notes/engineering/initiatives/2026_08_06_host_home_geolocation.md",
+      "notes": "The coordinate stored is always the host's own pin placement, never the address lookup's coordinate. The lookup only decides where the map opens. The lookup returns a cleaned-up street line, and that line replaces the host's typing only when the match is exact or estimated along the street. A near match never overwrites what the host typed. The notes say a host can always list an address that is too new to be found, because typing the address and dragging the pin always works. The map is a vector street map, with no satellite imagery, because satellite photos are often 1 to 4 years out of date and new construction can show as an empty lot.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "5e030145-1702-48b7-9abc-48677ae4bbf8",
+      "by": "claude",
+      "title": "itsFurnished docs: Host Home Geolocation, what is stored and who sees it",
+      "url": "../docs/notes/engineering/initiatives/2026_08_06_host_home_geolocation.md",
+      "notes": "The saved fields are street line, city, state, ZIP, and the pin's latitude and longitude. The notes say the street address is visible only to the host, on their own listing page, and guests never see it. The host sends the real address in chat once a stay is confirmed. The notes also say a saved address can't be edited after the listing is created, and hosts who need that message itsFurnished. Before the listing is created, the wizard's street box is where a host fixes a typo. The notes describe the editing limit as a deliberate omission, so check it is still true before publishing.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "f24168dd-a5bf-43a9-9cca-11c1d09ff8d7",
+      "by": "claude",
+      "title": "itsFurnished app: Public home page location block",
+      "url": "src/app/(frontend)/components/features/homes/home-location.tsx",
+      "notes": "Guests see a \"Where you’ll be\" map and the line \"{city}, {state} — exact address shared by the host once your stay is confirmed.\" The page shows the city and state, not the street address.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "a0a99a4d-04e8-462f-9475-3b8d50d32d9b",
+      "by": "claude",
+      "title": "itsFurnished app: Neighborhood map on the home page",
+      "url": "src/app/(frontend)/components/features/homes/home-location-map-canvas.tsx",
+      "notes": "The guest-facing map shows an approximate-area circle with a home badge instead of an exact pin, labeled \"Map of the home’s approximate area\". Guests can pan and zoom between a metro-wide view and a view of a few blocks, and zoom is capped so the circle can't imply a smaller area. The article can tell hosts that guests see a neighborhood circle and never the dropped pin.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "eab3652e-3ee6-44b9-a2e5-54dc5b70689f",
+      "by": "claude",
+      "title": "itsFurnished app: Approximate home location service",
+      "url": "src/app/(backend)/services/homes/approximate-home-location-service.ts",
+      "notes": "Every public read of a home's location snaps the host's pin to a coarse grid, so the exact pin is never exposed. The code comment says the exact pin would reverse-geocode straight to the address. Each home always lands on the same snapped point, so repeated reads can't be averaged back to the real pin.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    },
+    {
+      "id": "b97e06d5-8453-4a5f-ab45-09d307601f7b",
+      "by": "claude",
+      "title": "itsFurnished app: Public coordinate grid size",
+      "url": "src/app/(backend)/adapters/db/predicates/search-bounds-predicate.ts",
+      "notes": "The public grid step is 0.005 degrees, which the code comment puts at about 550 m north to south, so dozens of homes share a point. This means the pin the host drops can show up on search and home-page maps up to roughly 275 m away on each axis. The article can use \"roughly a few blocks\" rather than exact figures.",
+      "addedAt": "2026-12-02T23:40:06.760Z"
+    }
+  ],
+  "approved": {
+    "outline": "2026-12-02T23:43:32.311Z",
+    "article": "2026-12-02T23:49:19.353Z"
+  }
+}

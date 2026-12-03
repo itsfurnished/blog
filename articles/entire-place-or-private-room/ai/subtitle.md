@@ -1,0 +1,1 @@
+Our listing guide to help you decide which spaces guests get to themselves and which they'll share.

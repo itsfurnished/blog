@@ -1,0 +1,1 @@
+Tell guests about laundry, parking, entry, pets, and smoking so the right guests find your home.

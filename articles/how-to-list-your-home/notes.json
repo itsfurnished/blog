@@ -1,0 +1,75 @@
+{
+  "createdAt": "2026-12-01T22:11:24.437Z",
+  "description": "This article should be about listing your home on It's Furnished and it should basically be the featured article that we have on the home page of the blog. What I want to do is give a high-level overview of the steps that are required for listing your home on its furnished and get people excited for listing their home. This is mainly a how-to page, but also a slight sales pitch in the sense that I want people to be excited about listing their home.",
+  "outline": "- Simple and brief introduction that says listing your home on itsFurnished is simple and can be completed in minutes. This comprehensive guide gives you an overview of each step. It will prepare you with everything you need to get started.\n\n## Why list your home on itsFurnished?\n\n- Free to list, no booking fees\n- We have listened to hosts, and have completely eliminated the upfront risk to listing their home and getting connected to interested guests.\n\n## How to list your home on itsFurnished\n\n- Let's mention that there is a simple and easy flow that walks the host through setting up their home step by step with helpful articles for each step as they go if needed\n- Give a brief overview of all the steps and maybe group them according to generally what the steps ask about.\n\n## What to have ready as you begin\n\n- At least 5 photos\n- U.S. mobile number, plus driver's license or passport (Maybe we mention that they should have good lighting for verifying their identity.) [3]\n\n## What happens after you publish?\n\n- Keep in mind this is somewhat of a sales pitch so we want to say that the listing will go live after their ID verification succeeds and it will immediately be shown to guests searching for homes in their area.\n- Guests searching your area see your home, and you can edit any of the details about your listing anytime [1]",
+  "research": [
+    {
+      "id": "6c0d179e-7ab1-4cbb-8256-bd66d4362bfe",
+      "by": "claude",
+      "title": "itsFurnished app code: listing wizard screens (listing-screens.ts)",
+      "url": "file:///Users/computer_osx/itsfurnished/app/src/app/(frontend)/components/features/host-listing/listing-screens.ts",
+      "notes": "This is the app's own code, not a web page. The wizard has 14 screens: home type, space type, address, rooms and beds, essentials (laundry, parking, entry, pets), amenities, photos, title and description, monthly rent, utilities and fees, stay length, membership, phone verification and review. The address screen says the exact address is never shown to guests and only places the map pin. The photos screen requires at least 5 photos and allows up to 25, and the first photo is the cover. The rent screen says guests pay the host directly and itsFurnished never handles payments. The stay-length screen says guests can only request stays inside the host's range, and a maximum is optional. Review's Publish starts the ID check, and the review screen says guests searching the area will start seeing the home once it's published.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "66f22149-c275-4bb8-98a0-16b393dc0993",
+      "by": "claude",
+      "title": "itsFurnished app code: listing field limits (listing-limits.ts)",
+      "url": "file:///Users/computer_osx/itsfurnished/app/src/app/(frontend)/components/features/host-listing/listing-limits.ts",
+      "notes": "This is the app's own code, not a web page. A title must be 5 to 80 characters. A description must be 50 to 2,000 characters. The maximum guest count is 16. Rent and each fee are capped at $1,000,000. A listing can have up to 20 fees. The minimum stay cannot be below 30 days, and the maximum stay is capped at 1,825 days. These numbers can back up specific advice in the title, description, fees and stay-length sections.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "51cc5813-d8d4-4f18-92b7-99f3d9c61b55",
+      "by": "claude",
+      "title": "itsFurnished blog source: Verifying Your Phone and ID (verifying-your-identity/final.md)",
+      "url": "file:///Users/computer_osx/itsfurnished/app/blog/articles/verifying-your-identity/final.md",
+      "notes": "This is an existing itsFurnished article in the app repo. Publishing requires a confirmed U.S. mobile number, entered with a texted code, and an ID check run by Stripe. Stripe asks for a photo of a valid driver's license or passport plus a selfie. Guests see that the host is verified, but the ID itself stays private. The result arrives by email or on the Review screen, and the listing can go live automatically if it meets the publishing requirements. The failed-check fallback is help@itsfurnished.com.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "48df6e78-cfa3-4c11-87e3-ac9e55979373",
+      "by": "claude",
+      "title": "Hostfully: How to List Your Property on Furnished Finder",
+      "url": "https://www.hostfully.com/blog/list-on-furnished-finder/",
+      "notes": "Describes how a competing monthly-stay marketplace works. Steps: create an account, complete the host profile, enter property details (furnished status, amenities, utilities, pets, minimum rental period, parking), set a monthly rate, and upload photos. Furnished Finder charges $199 per year per property and takes no booking commission. It requires ID verification before a listing goes live. The article says rentals under $2,500 a month attract more than half of renters, and it advises leading with practical photos: workspace, kitchen, parking, laundry and bedroom. This is a third-party summary, so the article should not state Furnished Finder's prices as its own fact. It contrasts with itsFurnished being free to list.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "0c06e721-da0e-42a9-8af5-8b50995a1ca3",
+      "by": "claude",
+      "title": "Wunderflats: Rent out your furnished apartment",
+      "url": "https://wunderflats.com/uk/rent-out-furnished-apartments",
+      "notes": "The company's own page for hosts of furnished mid-term stays. Listing steps: enter the address, create an account, confirm your email, add apartment details, set an all-inclusive monthly rent, upload photos, and write a title and description. The page says you can post a listing in 15 minutes or less. Listing is free, with a service fee only after a tenant is found. A verification call happens before the listing goes live. The page gives an average booking length of 6 months and says the platform is for people temporarily relocating, not tourists.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "c4e69d1b-407a-43cc-9ade-8e706dc9600d",
+      "by": "claude",
+      "title": "Wunderflats Hub: The perfect apartment listing",
+      "url": "https://hub.wunderflats.com/the-perfect-apartment-listing-how-to-successfully-rent-out-your-temporary-furnished-apartment/",
+      "notes": "Gives photo and description guidance for furnished monthly rentals. It recommends 12 to 20 landscape photos, at least 1920px wide, with the best cover photo first. Photos should follow a tour order: entrance, living room, bedroom, kitchen, bathroom, workspace, then balcony or view. Descriptions should cover what the place is (size and layout), where it is, what's included (utilities, internet speed, appliances) and who it suits. It advises writing factually and avoiding superlatives, for example stating the size rather than saying 'cosy'. It optionally suggests a floor plan for larger apartments.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "ea5820e3-0f02-4e3c-99d0-d133f04dca6d",
+      "by": "claude",
+      "title": "Airbnb: How to set up an effective listing page",
+      "url": "https://www.airbnb.com/resources/hosting-homes/a/how-to-set-up-an-effective-listing-page-12",
+      "notes": "Airbnb's own host guidance. Upload multiple photos of each room from different angles and show every area guests can access. Caption details such as sleeping arrangements and amenities. Pick the cover photo carefully, because guests see it with the title in search results. Keep photos current. List amenities such as wifi, a laptop-friendly workspace, free parking and pet-friendly space. Set minimum and maximum nights and block dates when you aren't hosting. Respond to requests within 24 hours. The page gives no photo count or title length.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    },
+    {
+      "id": "47fa18e4-ac01-43d8-8b92-1618f8799af0",
+      "by": "claude",
+      "title": "IRS: Publication 527, Residential Rental Property",
+      "url": "https://www.irs.gov/publications/p527",
+      "notes": "The IRS says that in most cases you must include all rent you receive in gross income. Rent for fewer than 15 days in a year on a home you also use personally is not reported as income. Rent from ordinary rentals goes on Schedule E. If you provide substantial services mainly for the tenant's convenience, such as regular cleaning, linen changes or maid service, the income goes on Schedule C. Furniture and equipment used for the rental can be depreciated, with appliances as 5-year property. Use this for a short, careful note that hosts should check taxes, not for tax advice.",
+      "addedAt": "2026-12-01T23:18:18.438Z"
+    }
+  ],
+  "approved": {
+    "outline": "2026-12-02T22:34:04.858Z",
+    "article": "2026-12-02T22:57:55.760Z"
+  }
+}

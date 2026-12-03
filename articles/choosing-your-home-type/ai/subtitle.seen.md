@@ -1,0 +1,1 @@
+Our listing guide to help you pick the home type that best describes your home

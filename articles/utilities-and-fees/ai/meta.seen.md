@@ -1,0 +1,1 @@
+Show guests whether utilities are included, whether parking costs extra, and which fees they pay once.

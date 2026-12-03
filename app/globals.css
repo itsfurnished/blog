@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+/* The itsFurnished colors (same as the Launch Playbook). Ink is text, action is pressable, coral is attention. */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --color-ink: oklch(0.24 0.025 264.15);
+  --color-soft: oklch(0.43 0.02 264.15);
+  --color-quiet: oklch(0.55 0.015 264.15);
+  --color-faint: oklch(0.7 0.012 264.15);
+  --color-line: oklch(0.93 0.008 240);
+  --color-action: oklch(0.3896 0.0292 264.15);
+  --color-action-deep: oklch(0.3 0.03 264.15);
+  --color-tint: oklch(0.967 0.012 210.68);
+  --color-tint-deep: oklch(0.935 0.02 210.68);
+  --color-coral: oklch(0.712 0.1673 22.25);
+  --color-coral-tint: oklch(0.957 0.028 22.25);
+  --color-coral-ink: oklch(0.47 0.15 22.25);
+  --color-sun-tint: oklch(0.962 0.065 95);
+  --color-sun-ink: oklch(0.44 0.09 70);
+  --color-mint-tint: oklch(0.955 0.05 160);
+  --color-mint-ink: oklch(0.4 0.095 160);
+  --color-sky-tint: oklch(0.955 0.035 240);
+  --color-sky-ink: oklch(0.42 0.12 252);
+}
+
+body {
+  background: linear-gradient(180deg, var(--color-tint) 0, #fff 22rem) no-repeat, #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-coral-tint);
+}
+
+/* The editable article, styled after the site's ArticleBody. */
+.article-body {
+  outline: none;
+  color: var(--color-soft);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.article-body > :first-child { margin-top: 0; }
+.article-body h2 { color: var(--color-ink); font-size: 1.625rem; line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; margin: 2.5rem 0 1rem; }
+.article-body h3 { color: var(--color-ink); font-size: 1.1875rem; font-weight: 600; margin: 2rem 0 0.75rem; }
+.article-body p { margin: 0 0 1.5rem; }
+.article-body ul, .article-body ol { margin: 0 0 1.5rem; padding-left: 1.5rem; }
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body li + li { margin-top: 0.5rem; }
+.article-body strong { color: var(--color-ink); font-weight: 600; }
+.article-body a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--color-faint); }
+.article-body blockquote { border-left: 2px solid var(--color-line); padding-left: 1rem; margin: 0 0 1.5rem; }
+.article-body table { width: 100%; border-collapse: collapse; margin: 0 0 1.5rem; border: 2px solid var(--color-line); }
+.article-body th, .article-body td { border: 2px solid var(--color-line); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+.article-body th { color: var(--color-ink); font-weight: 600; background: var(--color-tint); }
+.article-body:empty::before { content: attr(data-placeholder); color: var(--color-faint); }
+
+/* Proofread highlights paint over the article without changing its text (CSS Custom Highlight API). */
+::highlight(proofread) {
+  background-color: var(--color-sun-tint);
+  text-decoration: underline wavy var(--color-coral);
+}
+::highlight(proofread-active) {
+  background-color: var(--color-coral-tint);
+  text-decoration: underline wavy var(--color-coral);
+}

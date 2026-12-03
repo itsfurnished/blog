@@ -1,0 +1,1 @@
+This is one of the articles in the collection of articles that describes in details one of the steps of the the listing creation flow. This article will be directly linked to from that step in the listing creation flow in the app

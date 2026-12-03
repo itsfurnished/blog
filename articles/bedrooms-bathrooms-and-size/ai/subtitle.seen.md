@@ -1,0 +1,1 @@
+Our listing guide to help you choose your layout, count your bathrooms, and add your square footage.

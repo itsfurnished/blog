@@ -1,0 +1,1 @@
+Choose the minimum and maximum stay guests can request, starting at one month.

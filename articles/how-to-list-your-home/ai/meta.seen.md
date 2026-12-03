@@ -1,0 +1,1 @@
+For hosts: how to list your home on itsFurnished, what to have ready before you start, and how to verify your phone and ID so your home can go live.

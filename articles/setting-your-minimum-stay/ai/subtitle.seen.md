@@ -1,0 +1,1 @@
+Our listing guide to help you choose the shortest and longest stays guests can request.

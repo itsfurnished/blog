@@ -1,0 +1,75 @@
+{
+  "createdAt": "2026-11-30T18:25:46.194Z",
+  "description": "This is one of the articles in the collection of articles that describes in details one of the steps of the the listing creation flow. This article will be directly linked to from that step in the listing creation flow in the app",
+  "outline": "Simple introduction here specifying that choosing your home type is one of the steps in listing your home on itsFurnished.\n\n## Opening answer\n\n- Six choices, one required to continue [1]\n- Simplest answer - Pick the type you'd use to describe your home to a stranger [5]\n\n## How to pick your home type\n\n- Table: each type, when it fits [1]\n- Townhouse: attached, own entrance, nobody above or below [6][7]\n- Condo: owned unit, association holds building [7]\n- Apartment: unit in a multi-unit building [6]\n\n## What to do when your home fits two types\n\n- Townhouse or condo: units above or below? [6][7]\n- Still unsure: the name guests would recognize [5]\n\n## Why your home type matters to guests\n\n- Decides which guest filters show your home [3]\n- Other skips filters; choose it only as a last resort [3]\n- Sets how your listing summary and search card read [2]\n- Link: Entire place or private room\n\n## How to change your home type later\n\n- **Listings** tab, **Rooms and beds**, **Home type** [4]",
+  "research": [
+    {
+      "id": "aa45d911-7ab8-474a-8483-c410dbd48045",
+      "by": "claude",
+      "title": "itsFurnished app: Home type step in the listing creation flow",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/home-type-step.tsx",
+      "notes": "The screen shows six tiles, each with an icon: House, Apartment, Condo, Townhouse, Guesthouse and Other. A host must pick one before they can continue. If they try to continue without picking, the screen says \"Pick a home type.\" The screen is usually the first one in the flow.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "3882d56f-0036-4e18-bb07-942d2ce6780d",
+      "by": "claude",
+      "title": "itsFurnished app: How the home type shows up on listings",
+      "url": "src/app/(frontend)/components/features/catalog/home-labels.ts",
+      "notes": "The home type appears in the listing summary. An entire-place listing reads \"Entire apartment\" or \"Entire condo\". A private-room listing reads \"Private room in a house\" or \"Private room in an apartment\". Choosing Other makes the summary say \"home\". On search result cards, a private room is headlined \"Room in [city]\". A House or Other listing is headlined \"Home in [city]\". The other types use their own name, for example \"Townhouse in [city]\".",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "ad638466-fe36-4b96-b6f1-9ce49d84c4fd",
+      "by": "claude",
+      "title": "itsFurnished app: Search filter options",
+      "url": "src/app/(frontend)/components/features/search/search-filter-options.ts",
+      "notes": "Guests can filter search results by House, Apartment, Condo, Townhouse and Guesthouse. Other is not a filter option. That means the home type a host picks decides which guest filters the listing appears under, and a listing marked Other won't appear when a guest filters by home type.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "d940bd0d-1f52-4e7c-95fd-dbf8ecd18022",
+      "by": "claude",
+      "title": "itsFurnished app: Rooms & beds step (editing home type after the listing is created)",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/rooms-beds-step.tsx",
+      "notes": "In the listing editor, the home type is a \"Home type\" field under Rooms & beds, right under Layout. Hosts can change it there. The step's own comment explains that the editor has no separate home type screen, which is why the field sits in Rooms & beds.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "2cbcf700-cf6d-4315-91fb-d11b5116d33e",
+      "by": "claude",
+      "title": "Airbnb Resource Center: How to choose a property type",
+      "url": "https://www.airbnb.com/resources/hosting-homes/a/how-to-choose-a-property-type-364",
+      "notes": "Airbnb says the property type helps guests decide whether a place meets their needs. It lists House, Apartment, Cabin, Guesthouse and Tiny home as examples. Its advice for hosts who aren't sure is to pick the type closest to how they'd describe the place to someone who has never been there. It also says the choice can be changed later, for example if early guests say a cabin feels more like a tiny home.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "d65702eb-6097-4e29-a794-6bc5119f04be",
+      "by": "claude",
+      "title": "U.S. Census Bureau, Survey of Construction: Definitions",
+      "url": "https://www.census.gov/construction/soc/definitions.html",
+      "notes": "The Census Bureau counts attached units as single-family (townhouses) only if each unit meets all four criteria. Each unit must be separated by a ground-to-roof wall, have its own heating system, have individual utility meters, and have no units above or below. Multifamily buildings contain units built one on top of another. They also include side-by-side units that lack a ground-to-roof wall or share common facilities. Buildings that fail the single-family test are classed as multifamily. This gives a firm line between a townhouse and an apartment building.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "9af0791d-922a-4c72-9254-0042d2f2fa5f",
+      "by": "claude",
+      "title": "Chase: Condo vs. townhouse",
+      "url": "https://www.chase.com/personal/mortgage/education/finding-a-home/condo-vs-townhouse",
+      "notes": "Chase says condo ownership extends to the walls of the unit and everything inside. The building, land and common areas are held by an HOA or condo association. Townhouse ownership typically includes the living space, the walls around it, and usually the lot and entrance. A townhouse shares at most two walls with neighbors, and each home has its own entrance. Condos can have neighbors on more sides, and condo fees are often higher than townhouse HOA fees.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    },
+    {
+      "id": "25f70ba0-b4d7-4eb6-a85d-cb820b72b3ae",
+      "by": "claude",
+      "title": "Nasdaq: Condo vs. apartment: What's the difference? (via web search summary; page did not load when opened)",
+      "url": "https://www.nasdaq.com/articles/condo-vs.-apartment%3A-whats-the-difference",
+      "notes": "The search summary says a condo is a form of ownership, not a building style. It also says apartment tenants pay rent to the owner of the unit. Condos and apartments can look the same from outside. The page timed out when I opened it, so I could not confirm the wording. Verify it before the article relies on it.",
+      "addedAt": "2026-12-02T23:09:52.985Z"
+    }
+  ],
+  "approved": {
+    "outline": "2026-12-02T23:14:57.160Z",
+    "article": "2026-12-02T23:24:43.294Z"
+  }
+}

@@ -1,0 +1,1 @@
+Add at least 5 photos of your home, pick a cover photo, and show guests what living there is like.

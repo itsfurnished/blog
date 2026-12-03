@@ -1,0 +1,1 @@
+Adding Photos and Choosing Your Cover Photo

@@ -1,0 +1,1 @@
+Wi-Fi, Kitchen, Laundry, and More. Choosing Your Amenities.

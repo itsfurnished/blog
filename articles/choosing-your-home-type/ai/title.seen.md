@@ -1,0 +1,1 @@
+House, Apartment, Condo, or Townhouse? Picking Your Home Type

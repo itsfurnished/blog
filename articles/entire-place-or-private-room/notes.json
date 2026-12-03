@@ -1,0 +1,67 @@
+{
+  "createdAt": "2026-12-01T21:10:35.321Z",
+  "description": "This is one of the articles in the collection of articles that describes in details one of the steps of the the listing creation flow. This article will be directly linked to from that step in the listing creation flow in the app",
+  "outline": "Simple introduction saying choosing between an entire place and a private room is one of the steps in listing your home on itsFurnished, then a preview of the guide.\n\n## Opening answer\n\n- Two choices, one required to continue [1]\n- Simplest answer - Whole home to themselves? Entire place. Otherwise, private room [1]\n\n## How to choose between an entire place and a private room\n\n- Table: each option, when it fits [1][7]\n- Entire place: nothing shared with host or others [7]\n- Private room: own bedroom, other areas shared [7]\n- No shared-room option; guests get their own room [1][7]\n\n## What changes when you pick a private room\n\n- Asked whether the bathroom is private or shared [4][5]\n- Every listing is asked about the entrance [4]\n- Link: Laundry, parking, entrance, and house rules\n\n## Why your space type matters to guests\n\n- Sets how your home is labeled in search [6]\n- Guests request your home based on this choice [2]\n\n## How to change your space type later\n\n- Switch freely until you publish [2]\n- Locked after publishing; guests requested that space [2]",
+  "research": [
+    {
+      "id": "8af2b21e-913d-4683-88c3-888b03042c13",
+      "by": "claude",
+      "title": "itsFurnished app: Space type step of the listing flow",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/space-type-step.tsx",
+      "notes": "The step offers two tiles. \"An entire place\" says \"Guests have the whole home to themselves.\" \"A private room\" says \"Guests have their own room in your home.\" The host must pick one to continue, and if they haven't, the step says \"Pick what guests will have.\" There is no shared-room option.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "9d36f18f-b205-48d7-ac1d-f942f9c6f180",
+      "by": "claude",
+      "title": "itsFurnished app: Listing draft save rules (space type lock)",
+      "url": "src/app/(backend)/services/homes/update-home-draft-service.ts",
+      "notes": "Once a home has been published, the host can't switch between entire place and private room, because guests found and requested that specific space. Saving the same choice again is allowed. A home that has never been published can still switch. The code comment gives the reason: guests found and requested this space.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "6208a544-d478-4d79-988b-260b653f0e25",
+      "by": "claude",
+      "title": "itsFurnished app: Listing draft save rules (bathroom answer cleared)",
+      "url": "src/app/(backend)/services/homes/update-home-draft-service.ts",
+      "notes": "If a host switches a draft to an entire place, any saved private or shared bathroom answer is cleared. The bathroom question only applies to private rooms.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "8bee32da-4d73-4bc4-a6aa-b0ae07c2af54",
+      "by": "claude",
+      "title": "itsFurnished app: Essentials step (entrance and bathroom questions)",
+      "url": "src/app/(frontend)/components/features/host-listing/steps/essentials-step.tsx",
+      "notes": "Every listing is asked whether the entrance is Private or Shared. Only private-room listings are also asked whether the bathroom is Private or Shared, and the host must answer it to continue. Entire-place listings never see the bathroom question. So the space type choice decides which shared spaces the host has to describe.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "80e0f966-238f-41e0-8651-c6d30624facd",
+      "by": "claude",
+      "title": "itsFurnished app: Publish requirements check",
+      "url": "src/app/(backend)/services/homes/evaluate-listing-requirements-service.ts",
+      "notes": "The listing can't be published without a space type. For a private room, the bathroom answer is also required. For an entire place, that requirement counts as satisfied automatically.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "eaf6c8db-3974-4d19-a6e8-d1b1fd9ee896",
+      "by": "claude",
+      "title": "itsFurnished app: How the choice appears to guests",
+      "url": "src/app/(frontend)/components/features/catalog/home-labels.ts",
+      "notes": "Guests see the choice in the listing summary and on search cards. The summary reads \"Entire apartment\" or \"Private room in a house\". The card headline reads \"Room in [city]\" for a private room and uses the home type (for example \"Apartment in [city]\") for an entire place. The home page title reads \"Furnished private room in a house\" or \"Furnished 2-bedroom apartment\".",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    },
+    {
+      "id": "d95c72b9-f7e4-45bc-a032-aaed9a916396",
+      "by": "claude",
+      "title": "Airbnb Help Center: Types of places to stay",
+      "url": "https://www.airbnb.com/help/article/5",
+      "notes": "Airbnb defines an entire place as the whole property to yourself, typically with a bedroom, bathroom, kitchen and separate entrance. A private room is your own bedroom, with other areas shared with the host or other guests. It also has a third category, shared room, where guests sleep in a space shared with others. itsFurnished only offers the first two, so the article can say that a shared sleeping space is not a listing option.",
+      "addedAt": "2026-12-02T23:27:17.802Z"
+    }
+  ],
+  "approved": {
+    "outline": "2026-12-02T23:30:22.622Z",
+    "article": "2026-12-02T23:38:26.052Z"
+  }
+}

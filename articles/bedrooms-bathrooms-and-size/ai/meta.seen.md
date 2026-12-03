@@ -1,0 +1,1 @@
+Choose a bedrooms or studio layout, count full and half bathrooms, and add the size of your home.

@@ -1,0 +1,1 @@
+Pick the amenities your home offers so guests can find it when they filter their search.

@@ -1,0 +1,22 @@
+{
+  "name": "blog-studio",
+  "private": true,
+  "scripts": {
+    "start": "(sleep 4 && open http://127.0.0.1:4322) & next dev -p 4322 -H 127.0.0.1",
+    "dev": "next dev -p 4322 -H 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,1 @@
+Check how your listing looks to guests, publish it, and see what happens once your home goes live.

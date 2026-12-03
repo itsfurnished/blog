@@ -1,0 +1,1 @@
+Studio or Bedrooms? Setting Your Layout, Bathrooms, and Size

@@ -1,0 +1,1 @@
+Write a short, specific title and a description that helps guests picture living in your home.

@@ -1,0 +1,1 @@
+Verify your mobile number and your driver’s license or passport so your listing can go live.

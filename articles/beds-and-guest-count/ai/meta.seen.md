@@ -1,0 +1,1 @@
+Add the beds in each room and set how many guests your home comfortably fits.

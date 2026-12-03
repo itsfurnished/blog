@@ -1,0 +1,1 @@
+Tell guests which spaces are theirs and which they’ll share during their stay.

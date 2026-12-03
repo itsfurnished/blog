@@ -1,0 +1,1 @@
+Place your listing on the map and see which location details guests can see.
